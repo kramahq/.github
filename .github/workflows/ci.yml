@@ -36,5 +36,5 @@ jobs:
       - run: pnpm build
       - run: pnpm lint
       - run: pnpm test
-      # A cross-platform `npx kramahq` smoke test is still to be added:
+      # Cross-platform `npx kramahq` smoke test (architecture 6a) is added with M7.2:
       # pack the tarball, then run `npx` from it on each OS, including a path with spaces.

@@ -6,7 +6,7 @@ Please **do not** open a public issue, a pull request or a discussion for a vuln
 
 Report it privately with GitHub's [private vulnerability reporting](https://docs.github.com/en/code-security/security-advisories/guidance-on-reporting-and-writing-information-about-vulnerabilities/privately-reporting-a-security-vulnerability) on the repository that is affected: open its **Security** tab and choose **Report a vulnerability**. The report is visible only to you and the maintainers.
 
-If you cannot use GitHub for this, a contact address will be listed here before the first release. <!-- CONTACT-PLACEHOLDER -->
+If you cannot use GitHub for this, email **shashikanth.gs@outlook.com**.
 
 Include the affected version or commit, a description, the steps to reproduce it and the impact you see. Do not include real credentials or other people's data.
 

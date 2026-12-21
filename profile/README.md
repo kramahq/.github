@@ -6,7 +6,7 @@ Krama is an open-source control plane that runs a team of the coding agents you 
 
 ## Quick start
 
-You need Node.js and pnpm (see the [getting started guide](https://github.com/kramahq/krama-docs/blob/main/docs/guides/getting-started.md) for versions), and the coding agent your pack uses, installed and signed in.
+You need Node.js 24 or newer and pnpm, and the coding agent your pack uses, installed and signed in.
 
 ```
 git clone https://github.com/kramahq/krama.git
