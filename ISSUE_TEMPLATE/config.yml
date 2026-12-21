@@ -5,4 +5,4 @@ contact_links:
     about: Ask questions and share ideas in Discussions.
   - name: Report a security vulnerability
     url: https://github.com/kramahq/.github/blob/main/SECURITY.md
-    about: Please report privately; do not open a public issue.
+    about: Report privately with GitHub private vulnerability reporting; do not open a public issue.
