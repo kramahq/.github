@@ -1,5 +1,5 @@
 name: Pack request
-description: Request a new pack (an agent team and methodology)
+description: Request a new pack (an agent team and its way of working). Packs live in kramahq/krama-packs
 labels: ["type: pack", "status: triage"]
 body:
   - type: textarea

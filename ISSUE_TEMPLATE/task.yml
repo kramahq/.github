@@ -3,10 +3,10 @@ description: A scoped unit of work (maintainers and agreed contributors)
 labels: ["type: task"]
 body:
   - type: input
-    id: plan-id
+    id: reference
     attributes:
-      label: Task ID
-      placeholder: "e.g. M1.1"
+      label: Reference (optional)
+      placeholder: "e.g. a related issue, #123"
   - type: textarea
     id: deliverable
     attributes:

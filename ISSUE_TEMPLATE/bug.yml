@@ -19,8 +19,9 @@ body:
   - type: input
     id: version
     attributes:
-      label: Krama version
-      placeholder: "krama --version"
+      label: Krama version or commit
+      description: The version shown by `krama status`, or the commit of your checkout (`git rev-parse HEAD`).
+      placeholder: "0.1.0"
     validations:
       required: true
   - type: dropdown

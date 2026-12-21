@@ -11,6 +11,6 @@
 - [ ] Commits are signed off (`git commit -s`) and follow Conventional Commits
 - [ ] Tests added or updated
 - [ ] Docs updated if behaviour or API changed
-- [ ] Changeset added (published packages only)
+- [ ] Changeset added if a published package changed (`pnpm changeset`)
 - [ ] Works on Windows, Linux and macOS
-- [ ] No secrets, private links or internal planning content
+- [ ] No secrets, credentials or private links
