@@ -1,8 +1,14 @@
 # Krama
 
+**Claude plans. Codex builds. You decide.**
+
 Krama is an open-source control plane that runs a team of the coding agents you already have: Claude Code, Codex, GitHub Copilot, OpenCode and Antigravity. A team is a pack, a folder installed from git and pinned to a commit, and Krama asks you before it grants what the pack wants (network, MCP servers, secrets).
 
 > **Status: early alpha.** Krama runs from a checkout and the packs have not been run end to end against live agents yet. Licensed under Apache-2.0.
+
+![The Live view of a run: the lead hands work to the developer](https://raw.githubusercontent.com/kramahq/krama-docs/main/site/assets/screens/live.webp)
+
+The same team does work that is not code: the `deck` pack turns a spreadsheet and a brief into a board presentation, and asks you to approve the outline before the deck is built. The screen shows sample data.
 
 ## Quick start
 
