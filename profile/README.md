@@ -19,24 +19,27 @@ Krama runs a team of coding agents (Claude Code, Codex, GitHub Copilot, OpenCode
 
 The same team does work that is not code: the `deck` pack turns a spreadsheet and a brief into a board presentation, and asks you to approve the outline before the deck is built. The screen shows sample data.
 
-> **Status: early alpha.** Krama runs from a checkout and the packs have not been run end to end against live agents yet. Licensed under Apache-2.0.
+> **Status: early alpha.** The packs have not been run end to end against live agents yet. Licensed under Apache-2.0.
 
 ## Quick start
 
-You need Node.js 24 or newer and pnpm, and the coding agent your pack uses, installed and signed in.
+You need Node.js 24 or newer and the coding agent your pack uses, installed and signed in.
+
+```
+git clone https://github.com/kramahq/krama-packs.git
+npx kramahq serve --pack ./krama-packs/deck
+```
+
+Open the link it prints, then start a run from the web app or with `npx kramahq run pack_deck --input "..." --watch`.
+
+To run from a checkout of [krama](https://github.com/kramahq/krama) instead, for example to change Krama:
 
 ```
 git clone https://github.com/kramahq/krama.git
-git clone https://github.com/kramahq/krama-packs.git
 cd krama
 pnpm install && pnpm build
 node apps/cli/dist/main.js serve --pack ../krama-packs/deck
 ```
-
-Open the link it prints, then start a run from the web app or with `node apps/cli/dist/main.js run pack_deck --input "..." --watch`.
-
-<!-- NPM-PLACEHOLDER: not published yet; remove this note at first release -->
-Not on npm yet. Until the first release, run from a checkout. After the first release the server starts with `npx kramahq serve`.
 
 ## Repositories
 
